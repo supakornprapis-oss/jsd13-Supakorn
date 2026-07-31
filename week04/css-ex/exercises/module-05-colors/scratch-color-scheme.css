@@ -17,3 +17,31 @@
    7. .btn-secondary — background transparent, border var(--secondary), color var(--secondary)
    8. .site-footer — background var(--secondary), white text, text-align center, padding
    ============================================ */
+
+:root {
+   --primary-color: #3498db;
+   --secondary-color: #4a765c;
+   --accent: #f59e0b;
+   --bg: #475569;
+   --text: #f8fafc;
+
+}
+
+body {
+   background-color: var(--bg);
+   color: var(--text);
+   font-family: sans-serif;
+}
+
+.site-header {
+   background: var(--primary-color);
+   padding: 50px;
+   text: var(--text);
+}
+
+
+.content {
+   padding: 40px, 20px;
+   max-width: 800px;
+   margin: auto;
+}

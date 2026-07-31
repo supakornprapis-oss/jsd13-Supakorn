@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.card {
+    width: 100%;
+    max-width: 420px;
+    background-color: #f8f9fa;
+    border: 1px solid #111111;
+    padding: 36px 32px 48px 32px;
+    color: #0b1a28;
+}
+
+.card-title {
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin-bottom: 24px;
+    letter-spacing: -0.02em;
+}
+
+.card-subtitle {
+    font-size: 0.95rem;
+    line-height: 1.45;
+    color: #333333;
+    margin-bottom: 28px;
+    font-weight: 400;
+}
+
+.metric-group {
+    margin-bottom: 28px;
+}
+
+.metric-group:last-child {
+    margin-bottom: 0;
+}
+
+.stat-badge {
+    display: inline-block;
+    background-color: #37b752;
+    color: #081726;
+    font-size: 2.75rem;
+    font-weight: 800;
+    padding: 6px 20px;
+    border-radius: 18px;
+    margin-bottom: 12px;
+    letter-spacing: -0.02em;
+}
+
+.stat-description {
+    font-size: 0.95rem;
+    font-weight: 700;
+    line-height: 1.35;
+    color: #081726;
+}

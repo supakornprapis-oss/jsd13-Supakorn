@@ -11,9 +11,9 @@
 */
 
 .hex-box {
-  background: 008080;
-  color: white;
-  padding: 20px;
+   background: #008080;
+   color: white;
+   padding: 20px;
 }
 
 
@@ -24,8 +24,9 @@
 */
 
 .semi-box {
-  color: rgba(0, 0, 0, 2);
-  font-size: 1.2rem;
+   color: rgba(0, 0, 0, 0.5);
+
+   font-size: 1.2rem;
 }
 
 
@@ -36,7 +37,7 @@
 */
 
 .bad-contrast {
-  background: #f0f0f0;
-  color: #b0c4de;
-  padding: 20px;
+   background: #f0f0f0;
+   color: #b0c4de(0.9);
+   padding: 20px;
 }

@@ -11,13 +11,10 @@
    Fix: remove the extra specificity from the first selector.
 */
 
-p.highlight {
+.highlight {
   color: blue;
 }
 
-.highlight {
-  color: red;
-}
 
 
 /* --- Bug 2 ---
@@ -26,9 +23,6 @@ p.highlight {
    Fix: remove the extra specificity from the first selector.
 */
 
-.card p#special {
-  color: black;
-}
 
 #special {
   color: green;
@@ -44,6 +38,7 @@ p.highlight {
 
 .btn {
   color: black;
+  color: white;
   background: #1d77d1;
   padding: 12px 24px;
   border: none;

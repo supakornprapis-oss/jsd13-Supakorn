@@ -1,0 +1,68 @@
+{
+	"_id": ObjectId("12123124dsasd123123"),
+	"email": "customer@email.com",
+	"password": "sdadqwad",
+	"first_name": "Somchai",
+	"last_name": "Jaidee",
+	"role": "customer",
+	"cart": [{}],
+	"created_at": ISODate("2026-07-30T22:39:27.000+07:00")
+}
+
+{
+	"_id": ObjectId("121231adas24dsasd123123"),
+	"name": "Liverpool Home Jersey 2026/2027",
+	"price": 2900,
+	"brand": "adidas",
+	"quantity": 999,
+	"category": "Jerseys",
+	"customize_option": {
+		"size" : ["S", "M", "L", "XL"],
+		"patches": [
+			{"patch_id": "p1", "name": "Premier League Badge", "price": 300, "quantity": 10}
+			{"patch_id": "p1", "name": "Uefa Champions League", "price": 300, "quantity": 10}
+		],
+		"flex_printing": [
+			{"flex_id": "f1", "name": "Messi", "price": 1000, "quantity": 10}
+		]
+	},
+	"available_status": true,
+}
+
+{
+	"_id": ObjectId("adsadasd23ewe1xc"),
+	"user_id": ObjectId("12123124dsasd123123"),
+	"order_date": ISODate("2026-07-30T22:39:27.000+07:00"),
+	"item": [
+		{
+			"product_id": ObjectId("121231adas24dsasd123123"),
+			"name": "Liverpool Home Jersey 2026/2027",
+			"price": 2900,
+			"brand": "adidas",
+			"quantity": 999,
+			"category": "Jerseys",
+			"available_status": true,
+			"size" : "S"
+		},
+		{
+			"_id": ObjectId("121231adas24dsasd123123"),
+			"name": "Liverpool Home Jersey 2026/2027",
+			"price": 2900,
+			"brand": "adidas",
+			"quantity": 999,
+			"category": "Jerseys",
+			"available_status": true,
+			"size" : "L"
+		},
+		{
+			"item_total_price": 5800
+		}
+	],
+	"pricing": 5800,
+	"payment": {
+		"method": "PromptPay",
+		"paid_at": ISODate("2026-07-30T22:39:27.000+07:00")
+	},
+	"payment_status" : "complete"
+	}
+}
